@@ -1,0 +1,145 @@
+7:36:37 Tab11 FinishNav129
+7:36:37 Tab11 PageLoad
+7:36:42 Tab11 StartNav130 #typed
+7:36:42 Tab11 FinishNav130
+7:36:42 Tab11 PageLoad
+7:36:48 Tab11 StartNav131 #typed
+7:36:48 Tab11 FinishNav131
+7:36:48 Tab11 PageLoad
+7:36:53 Tab11 StartNav132 #typed
+7:36:53 Tab11 FinishNav132
+7:36:53 Tab11 PageLoad
+7:37:40 Tab11 StartNav133 #typed
+7:37:40 Tab11 FinishNav133
+7:37:40 Tab11 PageLoad
+7:38:02 Tab11 StartNav134 #typed
+7:38:02 Tab11 FinishNav134
+7:38:02 Tab11 PageLoad
+7:38:21 Microsoft.NewBrowser_Popup
+7:38:21 Microsoft.BrowserList.AddBrowser
+7:38:21 Browser12 Insert active Tab12 at 0
+7:38:21 Tab12 StartNav135 #auto_toplevel
+7:38:21 Tab12 StartNav136 #typed
+7:38:21 Tab12 FinishNav135
+7:38:21 Tab12 PageLoad
+7:38:21 Tab12 FinishNav136
+7:38:21 Tab12 StartNav137 #typed
+7:38:21 Tab12 PageLoad
+7:38:21 Tab12 FinishNav137
+7:38:21 Tab12 PageLoad
+7:38:42 Tab12 StartNav138 #typed
+7:38:42 Tab12 FinishNav138
+7:38:42 Tab12 PageLoad
+7:38:56 Tab3 StartNav139 #typed
+7:38:56 Tab3 FinishNav139
+7:38:56 Tab3 PageLoad
+7:39:05 Tab3 StartNav140 #typed
+7:39:05 Tab3 FinishNav140
+7:39:05 Tab3 PageLoad
+7:39:12 Tab3 StartNav141 #typed
+7:39:12 Tab3 FinishNav141
+7:39:12 Tab3 PageLoad
+7:39:17 Tab3 StartNav142 #typed
+7:39:17 Tab3 FinishNav142
+7:39:17 Tab3 PageLoad
+0:00:00 Startup
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpEphemeralProfiles
+0:00:00 Microsoft.DeleteProfileHelper.CleanUpDeletedProfiles
+0:00:00 Microsoft.NewBrowser_Popup
+0:00:00 Microsoft.BrowserList.AddBrowser
+0:00:00 Browser1 Insert active Tab1 at 0
+0:00:00 Tab1 StartNav1 #auto_toplevel
+0:00:00 Microsoft.NewBrowser_Popup
+0:00:00 Microsoft.BrowserList.AddBrowser
+0:00:00 Browser2 Insert active Tab2 at 0
+0:00:00 Tab2 StartNav2 #auto_toplevel
+0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_False
+0:00:00 Microsoft.Shutdown.OnWindowClosing
+0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:00 Microsoft.Shutdown.TabStripModel.CloseAllTabs
+0:00:00 Microsoft.Shutdown.TabStripModel.CloseTabs
+0:00:00 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+0:00:00 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+0:00:00 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+0:00:00 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+0:00:00 Tab1 FinishNav1 ERR_ABORTED
+0:00:00 Tab1 RenderProcessGone
+0:00:00 Microsoft.UnloadController.ClearUnloadState
+0:00:00 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+0:00:00 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+0:00:00 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:00:00 Microsoft.UnloadController.ClearUnloadState
+0:00:00 Browser1 Close Tab1 at 0
+0:00:00 Tab1 WebContentsDestroyed
+0:00:00 Microsoft.UnloadController.TabStripEmpty
+0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:00 Microsoft.Shutdown.OnWindowClosing
+0:00:00 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:00 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:00:00 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:00:00 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:00:00 Widget Closed: BrowserWidget
+0:00:00 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:00:00 Microsoft.Shutdown.OnWindowClosing
+0:00:00 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+0:00:00 Microsoft.Browser_Removed
+0:00:00 Tab2 StartNav3 #typed
+0:00:00 Tab2 FinishNav3 ERR_ABORTED
+0:00:00 Tab2 StartNav4 #typed
+0:00:00 Tab2 FinishNav2
+0:00:00 Tab2 PageLoad
+0:00:00 Tab2 FinishNav4
+0:00:00 Tab2 PageLoad
+0:00:07 Tab2 StartNav5 #typed
+0:00:07 Tab2 FinishNav5
+0:00:07 Tab2 PageLoad
+0:00:23 Tab2 StartNav6 #typed
+0:00:23 Tab2 FinishNav6
+0:00:23 Tab2 PageLoad
+0:01:19 Tab2 StartNav7 #typed
+0:01:19 Tab2 FinishNav7
+0:01:19 Tab2 PageLoad
+0:01:20 Tab2 StartNav8 #typed
+0:01:20 Tab2 FinishNav8
+0:01:20 Tab2 PageLoad
+0:01:42 Tab2 StartNav9 #typed
+0:01:42 Tab2 FinishNav9
+0:01:42 Tab2 PageLoad
+0:02:04 Microsoft.NewBrowser_Popup
+0:02:04 Microsoft.BrowserList.AddBrowser
+0:02:04 Browser3 Insert active Tab3 at 0
+0:02:04 Tab3 StartNav10 #auto_toplevel
+0:02:04 Tab3 StartNav11 #typed
+0:02:04 Tab3 FinishNav10
+0:02:04 Tab3 PageLoad
+0:02:04 Tab3 FinishNav11
+0:02:04 Tab3 PageLoad
+0:02:05 Tab3 StartNav12 #typed
+0:02:05 Tab3 FinishNav12
+0:02:05 Tab3 PageLoad
+0:02:42 Tab3 StartNav13 #typed
+0:02:42 Tab3 FinishNav13
+0:02:42 Tab3 PageLoad
+0:02:44 Tab3 StartNav14 #typed
+0:02:44 Tab3 FinishNav14
+0:02:44 Tab3 PageLoad
+0:06:48 Tab3 StartNav15 #typed
+0:06:48 Tab3 FinishNav15
+0:06:48 Tab3 PageLoad
+0:06:48 Tab3 StartNav16 #typed
+0:06:48 Tab3 FinishNav16
+0:06:48 Tab3 PageLoad
+0:06:53 Tab3 StartNav17 #typed
+0:06:53 Tab3 FinishNav17
+0:06:53 Tab3 PageLoad
+0:08:36 Tab3 StartNav18 #typed
+0:08:36 Tab3 FinishNav18
+0:08:36 Tab3 PageLoad
+1:56:44 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
